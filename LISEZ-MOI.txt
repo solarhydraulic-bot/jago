@@ -21,3 +21,9 @@ ACTIVER APRÈS PAIEMENT
 - Faire une sauvegarde chaque semaine et l'envoyer sur WhatsApp ou par mail.
 - Ne pas effacer les données de Chrome : cela efface aussi la boutique.
 - Un téléphone = une caisse. Deux téléphones ne partagent pas leurs données.
+
+METTRE À JOUR L'APPLICATION
+1. Dans le dépôt GitHub : « Add file » > « Upload files », envoie les nouveaux fichiers (mêmes noms), puis « Commit changes ».
+2. Attends la coche verte dans l'onglet Actions.
+3. Sur chaque appareil : ouvre l'application avec internet, ferme-la complètement, puis rouvre-la.
+Les données des clients restent sur leur appareil. Par prudence, fais une sauvegarde avant.
