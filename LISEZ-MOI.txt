@@ -1,0 +1,23 @@
+JAGO FACILE : METTRE L'APPLICATION EN LIGNE (une seule fois)
+
+1. Sur github.com, crée un dépôt public, par exemple « jago ».
+2. Décompresse ce dossier, puis « Add file » > « Upload files » : envoie tous les fichiers (index.html, sw.js, manifest.webmanifest, les 2 icônes).
+3. Settings > Pages > Branch : main > Save. Après quelques minutes, GitHub donne l'adresse de l'application.
+Ne mets JAMAIS generateur-codes-SECRET.html en ligne.
+Ne change plus l'adresse ensuite : les données de chaque client sont liées à cette adresse sur son téléphone.
+
+INSTALLER CHEZ UN CLIENT
+1. Ouvre l'adresse dans Chrome sur son téléphone, avec internet.
+2. Menu de Chrome > « Ajouter à l'écran d'accueil » > Installer.
+3. Ouvre l'application une fois : ensuite elle marche sans internet.
+4. Entre le nom de la boutique et les articles. L'essai dure 14 jours.
+
+ACTIVER APRÈS PAIEMENT
+1. Le client lit son numéro de boutique dans Réglages > Licence.
+2. Ouvre generateur-codes-SECRET.html dans Chrome, crée le code et envoie-le par WhatsApp.
+3. Le client le colle dans Réglages > Licence > Activer.
+
+À DIRE À CHAQUE CLIENT
+- Faire une sauvegarde chaque semaine et l'envoyer sur WhatsApp ou par mail.
+- Ne pas effacer les données de Chrome : cela efface aussi la boutique.
+- Un téléphone = une caisse. Deux téléphones ne partagent pas leurs données.
